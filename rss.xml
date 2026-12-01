@@ -5,9 +5,21 @@
     <link>https://usmacd.com/</link>
     <language>zh-CN</language>
     <copyright>All rights reserved 2026, 曼福吉</copyright>
-    <lastBuildDate>Mon, 09 Nov 2026 16:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:00:00 GMT</lastBuildDate>
     <generator>Hexo</generator>
     <atom:link href="https://usmacd.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OnePlus ColorOS 17 禁用遥测</title>
+      <link>https://usmacd.com/cn/oneplus_disable_telemetry/</link>
+      <description>
+        <![CDATA[<p>国内的手机厂商在官方ROM 中，可能会预置信息收集的 packages，禁用这些 Packages 可以保障隐私和数据安全。</p>
+<h2 id="用户界面中设置"><a href="#用户界面中设置" class="headerlink" title="用户界面中设置"></a>用户界面中设置</h2><ul>
+<li>前往 设置 &gt; 隐私与安全 &gt; 设备标识与广告 &gt;]]>
+      </description>
+      <author>曼福吉</author>
+      <category domain="https://usmacd.com/tags/Android/">Android</category>
+      <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>如何提升自己的稀缺性 ？</title>
       <link>https://usmacd.com/cn/the_few_people/</link>
@@ -130,19 +142,6 @@
       <category domain="https://usmacd.com/tags/%E6%9B%BC%E7%A6%8F%E5%90%89%E7%9A%84%E5%88%86%E4%BA%AB/">曼福吉的分享</category>
       <category domain="https://usmacd.com/tags/Learning/">Learning</category>
       <pubDate>Tue, 30 Dec 2025 16:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>坚持的秘诀</title>
-      <link>https://usmacd.com/cn/keep_hard/</link>
-      <description>
-        <![CDATA[<p>人生的道路上总有起起落落，成功需要长期的努力和坚持。然而，真正能够坚持到底的人却寥寥无几。</p>
-<p>坚持不懈的秘诀是什么? 是天生的毅力，还是后天的培养?</p>
-<p>有策略可以让我们坚持地更久吗？</p>
-<h2 id="美国百万富翁的共同点"><a href="#美国百万富翁的共同点" class="headerlink" title="美国百万富翁的共同点"></a>美国百万富]]>
-      </description>
-      <author>曼福吉</author>
-      <category domain="https://usmacd.com/tags/%E6%9B%BC%E7%A6%8F%E5%90%89%E7%9A%84%E5%88%86%E4%BA%AB/">曼福吉的分享</category>
-      <pubDate>Mon, 15 Dec 2025 16:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
